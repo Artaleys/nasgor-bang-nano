@@ -1,0 +1,9 @@
+Reference/ 
+node_modules/ 
+**/node_modules/ 
+vendor/ 
+**/vendor/ 
+.env 
+**/.env 
+.next/ 
+**/.next/
